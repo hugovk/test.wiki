@@ -2,22 +2,22 @@ Countries the [Transcontinental Race](https://www.transcontinental.cc/) has coll
 
 | | 1. 2013 | 2. 2014 | 3. 2015 | 4. 2016 | 5. 2017 | 6. 2018 |
 | --- | --- |--- | ---| ---| --- | --- |
-| 1 | UK | UK | Belgium | Belgium | Belgium | Belgium |
-| 2 | France | France |  France | France | France | France |
-| 3 | Belgium | Switzerland | Italy | Switzerland | Netherlands | Netherlands |
-| 4 | Luxembourg | Italy | Slovenia | Italy | Germany | Germany |
-| 5 | Switzerland | Germany | Croatia | Slovenia | Luxembourg | Luxembourg |
-| 6 | Germany | Austria | Bosnia & Herzegovina | Croatia | Austria | |
-| 7 | Italy | Liechtenstein | Montenegro | Bosnia & Herzegovina | Switzerland | |
-| 8 | Austria | Slovenia | Albania | Montenegro | Liechtenstein | |
-| 9 | Slovenia | Croatia | Serbia | Austria | Italy | |
-| 10 | Croatia | Bosnia & Herzegovina | Macedonia | Serbia | Slovenia | |
-| 11 | Serbia | Montenegro | Bulgaria | Bulgaria | Hungary | |
-| 12 | Bulgaria | Serbia | Kosovo | Kosovo | Slovakia | |
-| 13 | Turkey | Albania | Turkey | Turkey | Romania | |
-| 14 | Albania | Bulgaria | Greece | Liechtenstein | Croatia | |
-| 15 | Macedonia | Macedonia |  | Macedonia | Ukraine | |
-| 16 | Greece | Turkey |  | Greece | Bulgaria | |
-| 17 |  | Kosovo |  | Albania | Serbia | |
-| 18 |  | | | | Macedonia | |
-| 19 |  | | | | Greece | |
+| 1 | GBR | GBR | BEL | BEL | BEL | BEL |
+| 2 | FRA | FRA |  FRA | FRA | FRA | FRA |
+| 3 | BEL | CHE | ITA | CHE | NLD | NLD |
+| 4 | LUX | ITA | SVN | ITA | DEU | DEU |
+| 5 | CHE | DEU | HRV | SVN | LUX | LUX |
+| 6 | DEU | AUT | BIH | HRV | AUT | |
+| 7 | ITA | LIE | MNE | BIH | CHE | |
+| 8 | AUT | SVN | ALB | MNE | LIE | |
+| 9 | SVN | HRV | SRB | AUT | ITA | |
+| 10 | HRV | BIH | MKD | SRB | SVN | |
+| 11 | SRB | MNE | BGR | BGR | HUN | |
+| 12 | BGR | SRB | UNK | UNK | SVK | |
+| 13 | TUR | ALB | TUR | TUR | ROU | |
+| 14 | ALB | BGR | GRC | LIE | HRV | |
+| 15 | MKD | MKD |  | MKD | UKR | |
+| 16 | GRC | TUR |  | GRC | BGR | |
+| 17 |  | UNK |  | ALB | SRB | |
+| 18 |  | | | | MKD | |
+| 19 |  | | | | GRC | |
