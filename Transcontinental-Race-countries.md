@@ -2,22 +2,22 @@ Countries the [Transcontinental Race](https://www.transcontinental.cc/) has coll
 
 | | 1. 2013 | 2. 2014 | 3. 2015 | 4. 2016 | 5. 2017 | 6. 2018 |
 | --- | --- |--- | ---| ---| --- | --- |
-| 1 | GBR | GBR | BEL | BEL | BEL | BEL |
-| 2 | FRA | FRA |  FRA | FRA | FRA | FRA |
-| 3 | BEL | CHE | ITA | CHE | NLD | NLD |
-| 4 | LUX | ITA | SVN | ITA | DEU | DEU |
-| 5 | CHE | DEU | HRV | SVN | LUX | LUX |
-| 6 | DEU | AUT | BIH | HRV | AUT | |
-| 7 | ITA | LIE | MNE | BIH | CHE | |
-| 8 | AUT | SVN | ALB | MNE | LIE | |
-| 9 | SVN | HRV | SRB | AUT | ITA | |
-| 10 | HRV | BIH | MKD | SRB | SVN | |
-| 11 | SRB | MNE | BGR | BGR | HUN | |
-| 12 | BGR | SRB | UNK | UNK | SVK | |
-| 13 | TUR | ALB | TUR | TUR | ROU | |
-| 14 | ALB | BGR | GRC | LIE | HRV | |
-| 15 | MKD | MKD |  | MKD | UKR | |
-| 16 | GRC | TUR |  | GRC | BGR | |
-| 17 |  | UNK |  | ALB | SRB | |
-| 18 |  | | | | MKD | |
-| 19 |  | | | | GRC | |
+| 1 | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/gb.png) GB | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/gb.png) GB | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/be.png) BE | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/be.png) BE | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/be.png) BE | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/be.png) BE |
+| 2 | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/fr.png) FR | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/fr.png) FR |  ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/fr.png) FR | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/fr.png) FR | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/fr.png) FR | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/fr.png) FR |
+| 3 | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/be.png) BE | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/ch.png) CH | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/it.png) IT | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/ch.png) CH | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/nl.png) NL | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/nl.png) NL |
+| 4 | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/lu.png) LU | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/it.png) IT | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/si.png) SI | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/it.png) IT | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/de.png) DE | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/de.png) DE |
+| 5 | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/ch.png) CH | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/de.png) DE | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/hr.png) HR | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/si.png) SI | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/lu.png) LU | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/lu.png) LU |
+| 6 | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/de.png) DE | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/at.png) AT | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/ba.png) BA | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/hr.png) HR | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/at.png) AT | |
+| 7 | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/it.png) IT | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/li.png) LI | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/me.png) ME | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/ba.png) BA | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/ch.png) CH | |
+| 8 | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/at.png) AT | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/si.png) SI | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/al.png) AL | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/me.png) ME | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/li.png) LI | |
+| 9 | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/si.png) SI | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/hr.png) HR | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/rs.png) RS | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/at.png) AT | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/it.png) IT | |
+| 10 | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/hr.png) HR | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/ba.png) BA | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/mk.png) MK | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/rs.png) RS | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/si.png) SI | |
+| 11 | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/rs.png) RS | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/me.png) ME | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/bg.png) BG | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/bg.png) BG | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/hu.png) HU | |
+| 12 | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/bg.png) BG | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/rs.png) RS | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/xk.png) XK | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/xk.png) XK | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/sk.png) SK | |
+| 13 | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/tr.png) TR | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/al.png) AL | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/tr.png) TR | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/tr.png) TR | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/ro.png) RO | |
+| 14 | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/al.png) AL | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/bg.png) BG | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/gr.png) GR | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/li.png) LI | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/hr.png) HR | |
+| 15 | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/mk.png) MK | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/mk.png) MK |  | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/mk.png) MK | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/ua.png) UA | |
+| 16 | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/gr.png) GR | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/tr.png) TR |  | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/gr.png) GR | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/bg.png) BG | |
+| 17 |  | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/xk.png) XK |  | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/al.png) AL | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/rs.png) RS | |
+| 18 |  | | | | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/mk.png) MK | |
+| 19 |  | | | | ![](https://hugovk.github.io/flag-icon/png/16/country-4x3/gr.png) GR | |
