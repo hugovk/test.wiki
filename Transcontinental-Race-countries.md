@@ -1,3 +1,7 @@
+# Moved to https://hugovk.github.io/transconrace/
+
+---
+
 Countries the [Transcontinental Race](https://www.transcontinental.cc/) has collectively visited, roughly in order of first entry.
 
 |     |                               1. 2013                                |                               2. 2014                                |                               3. 2015                                |                               4. 2016                                |                               5. 2017                                |                               6. 2018                                |                                 All                                  |
